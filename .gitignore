@@ -1,0 +1,76 @@
+# ==========================
+# Maven / Build
+# ==========================
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# ==========================
+# IDEs
+# ==========================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+/out/
+
+# VS Code
+.vscode/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Database / H2 / Local files
+# ==========================
+*.db
+*.h2.db
+
+# ==========================
+# Spring Boot specific
+# ==========================
+/spring.log
+/boot-info.properties
+
+# ==========================
+# Eclipse / STS (optional, if you used STS)
+# ==========================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ==========================
+# NetBeans (optional)
+# ==========================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ==========================
+# Gradle (if you use Gradle in future)
+# ==========================
+/build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ==========================
+# Ignore target in specific modules but keep source
+# ==========================
+!**/src/main/**/target/
+!**/src/test/**/target/
